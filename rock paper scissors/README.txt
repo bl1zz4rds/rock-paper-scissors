@@ -1,0 +1,2 @@
+hi i am just a kid with a little bit of python knowledge and i made this rock paper scissors game with claude ai this is just for my homework i don't mind if u steal it cuz probably nobody knows about this game expect my teacher and my a few friends
+(this game is just for a homework)
